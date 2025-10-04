@@ -1,0 +1,39 @@
+body {
+    background: #c995a8;
+    background: radial-gradient(circle, rgba(201, 149, 168, 1) 0%, rgba(148, 187, 233, 1) 100%);   
+    background-attachment: fixed;
+    margin: 0;
+}
+
+
+.form-container {
+    background:rgb(221, 233, 245);
+    margin: 20vh auto 0 auto;
+    padding: 20px;
+    border-radius: 12px;
+    max-width: 600px;
+    box-shadow: 0 4px 12px rgb(0,0,0,0.1);
+}
+h1 {
+    text-align: center;
+    color: #e896d1;
+}
+#RegisterForm button {
+    padding: 10px;
+    margin: 20px 0px;
+    cursor: pointer;
+
+}
+.error {
+    color: red;
+    font-size: 16px;
+    margin-top: 5px;
+}
+
+.input-success {
+    border-color:green;
+}
+
+.input-error {
+    border-color: red;
+}
